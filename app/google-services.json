@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "320965664416",
+    "project_id": "otp-application-420",
+    "storage_bucket": "otp-application-420.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320965664416:android:f4334d183253948b10b3c5",
+        "android_client_info": {
+          "package_name": "com.otpapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCHan0eVLfhq-TP6zckVvVaNRQxbZJZ_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
