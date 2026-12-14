@@ -27,7 +27,7 @@ class GatewayService : Service() {
         super.onCreate()
         createChannel(this)
         val notification = NotificationCompat.Builder(this, CHANNEL_ID)
-            .setSmallIcon(R.mipmap.ic_launcher)
+            .setSmallIcon(R.drawable.ic_stat_otp)
             .setContentTitle(getString(R.string.app_name))
             .setContentText("OTP gateway is running and ready to send SMS")
             .setOngoing(true)
